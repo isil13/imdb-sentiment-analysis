@@ -25,7 +25,7 @@ Different classification algorithms were trained and evaluated on 12,500 unseen 
 | **Multinomial Naive Bayes** | 84.81% | 0.85 | 0.85 | 0.85 |
 | **Linear Support Vector Classifier (LinearSVC)** | 88.52% | 0.89 | 0.88 | 0.89 |
 | **Logistic Regression (Base)** | 88.70% | 0.89 | 0.89 | 0.89 |
-| **🏆 Logistic Regression (GridSearchCV Optimized)** | **[Buraya Final Yüzdeni Yaz]%** | **[P]** | **[R]** | **[F1]** |
+| **🏆 Logistic Regression (GridSearchCV Optimized)** | **[0.88704]%** | **[P]** | **[R]** | **[F1]** |
 
 > *Note: The Optimized Logistic Regression model was achieved by tuning the 'C' regularization parameter using 5-fold Cross-Validation.*
 
